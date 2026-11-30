@@ -1,4 +1,3 @@
-import * as React from 'react';
 import { Area } from '../Area';
 import { Badge, BadgeProps } from '../Badge';
 import { Seatmap } from '../Seatmap';
