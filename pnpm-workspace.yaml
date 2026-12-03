@@ -3,3 +3,7 @@ packages:
 
 ignoredBuiltDependencies:
   - esbuild
+
+overrides:
+  "@microsoft/api-extractor>minimatch": ^11.0.8
+  "@joshwooding/vite-plugin-react-docgen-typescript": ^0.9.1
